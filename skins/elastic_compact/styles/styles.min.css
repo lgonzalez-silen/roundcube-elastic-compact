@@ -6178,6 +6178,33 @@ html.dark-mode .CodeMirror-gutters {
 html.dark-mode .CodeMirror-activeline-background {
   background: #374549;
 }
+html.dark-mode .CodeMirror-cursor {
+  border-left-color: #c5d1d3;
+}
+html.dark-mode .cm-s-default .cm-keyword {
+  color: #c792ea;
+}
+html.dark-mode .cm-s-default .cm-atom,
+html.dark-mode .cm-s-default .cm-builtin,
+html.dark-mode .cm-s-default .cm-def {
+  color: #82aaff;
+}
+html.dark-mode .cm-s-default .cm-number {
+  color: #f78c6c;
+}
+html.dark-mode .cm-s-default .cm-operator,
+html.dark-mode .cm-s-default .cm-variable-2 {
+  color: #89ddff;
+}
+html.dark-mode .cm-s-default .cm-string {
+  color: #c3e88d;
+}
+html.dark-mode .cm-s-default .cm-string-2 {
+  color: #ffcb6b;
+}
+html.dark-mode .cm-s-default .cm-comment {
+  color: #a0acb1;
+}
 html.dark-mode .skinselection .skinthumbnail {
   border-color: #7c949c;
   background: transparent;
