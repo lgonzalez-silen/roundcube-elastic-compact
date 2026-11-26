@@ -1,6 +1,6 @@
 # Elastic Compact for Roundcube
 
-A denser desktop layout for Roundcube's Elastic skin, plus two small plugins.
+A denser desktop layout for Roundcube's Elastic skin, plus three small plugins.
 
 - **Skin `elastic_compact`** (a child skin of Elastic): one line per message in the list, slimmer toolbars and
   header, smaller base font. Phone and touch layouts are left exactly as Elastic ships them.
@@ -13,8 +13,11 @@ A denser desktop layout for Roundcube's Elastic skin, plus two small plugins.
   Roundcube only accepts a login while the pre-login session that rendered the form still exists; a login page left
   open longer than `session_lifetime` has lost it, so the first submit fails and only the second works. The plugin
   reloads a stale login page before it is used (never while someone is typing).
+- **Plugin `list_keep_scroll`** (any skin): the message list no longer jumps back to the top when the periodic
+  refresh finds a change in the open folder (Roundcube empties and rebuilds the list then). It keeps the message
+  that was at the top of the view in place; scrolled all the way up, new mail still shows at the top.
 
-Tested with Roundcube 1.7.6.
+Tested with Roundcube 1.7.7.
 
 ## Install
 
@@ -29,11 +32,11 @@ cd roundcube-elastic-compact
 Then add the plugins in `config/config.inc.php`:
 
 ```php
-$config['plugins'] = [ /* ... */ 'elastic_compact', 'login_refresh'];
+$config['plugins'] = [ /* ... */ 'elastic_compact', 'login_refresh', 'list_keep_scroll'];
 ```
 
 Users choose the skin in Settings > Preferences > User Interface > Interface skin. To make it the default for
-everyone: `$config['skin'] = 'elastic_compact';`. `login_refresh` is independent and useful on any skin.
+everyone: `$config['skin'] = 'elastic_compact';`. `login_refresh` and `list_keep_scroll` are independent and useful on any skin.
 
 ## After a Roundcube upgrade
 
